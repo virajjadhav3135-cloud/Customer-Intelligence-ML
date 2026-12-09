@@ -1,5 +1,10 @@
 # Customer Intelligence & Prediction System
 
+## 🚀 Live Demo
+
+[Click Here to View Live Project](https://customer-intelligence-ml-mqp74avyivw8zxgqimgvot.streamlit.app/)
+
+
 ## Project Overview
 An end-to-end Machine Learning project that predicts customer churn using customer information and service details.
 
