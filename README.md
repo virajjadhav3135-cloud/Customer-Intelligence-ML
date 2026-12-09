@@ -43,18 +43,22 @@ XGBoost was selected for the prediction application after model evaluation.
 
 ## Project Structure
 ```text
-Customer_Intelligence_ML/
+Customer-Intelligence-ML/
 │
 ├── app/
 │   └── app.py
+│
 ├── models/
 │   ├── feature_columns.pkl
-│   └── xgboost_churn_model.pkl
+│   ├── xgboost_churn_model.pkl
+│   └── .gitkeep
+│
 ├── notebooks/
 │   └── 01_Data_Exploration.ipynb
+│
+├── .gitignore
 ├── requirements.txt
 └── README.md
-```
 
 ## How to Run the Project
 
